@@ -1,0 +1,6 @@
+{
+  "name": "Smart Electrical Load Manager",
+  "description": "نظام ذكي لإدارة الأحمال الكهربائية والتحكم بالأجهزة ومراقبة الاستهلاك بالليرة السورية مع دعم بروتوكول الربط بـ ESP8266 وطرق تشغيل آلية مجدولة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
